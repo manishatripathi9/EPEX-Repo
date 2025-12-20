@@ -3,3 +3,4 @@ beautifulsoup4
 pytest
 pytest-playwright
 pytest-asyncio
+pytest-html-reporter
